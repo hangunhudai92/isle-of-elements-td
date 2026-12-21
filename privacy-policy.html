@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gizlilik Politikası / Privacy Policy — Isle of Elements TD</title>
+  <style>
+    :root {
+      --bg: #0c101a;
+      --card: #131a29;
+      --border: rgba(212, 175, 76, 0.45);
+      --gold: #ffd65e;
+      --accent: #52f0b8;
+      --text: #e9eef7;
+      --muted: #aab6ca;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 28px 16px 60px;
+      background: radial-gradient(circle at top, #182338 0%, var(--bg) 55%);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.65;
+    }
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+    }
+    header {
+      text-align: center;
+      margin-bottom: 28px;
+      padding: 28px 20px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      color: var(--gold);
+      font-size: 2rem;
+      letter-spacing: 0.4px;
+    }
+    .subtitle {
+      color: var(--accent);
+      font-weight: 600;
+      margin: 0;
+    }
+    .meta {
+      margin-top: 10px;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+    .lang-nav {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      margin-top: 16px;
+    }
+    .lang-nav a {
+      color: var(--gold);
+      text-decoration: none;
+      padding: 6px 14px;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      font-size: 0.9rem;
+    }
+    section.card {
+      background: var(--card);
+      border: 1px solid rgba(255, 255, 255, 0.10);
+      border-radius: 14px;
+      padding: 24px 26px;
+      margin-bottom: 24px;
+    }
+    h2 {
+      color: var(--gold);
+      margin-top: 0;
+      border-bottom: 1px solid rgba(255, 214, 94, 0.25);
+      padding-bottom: 8px;
+    }
+    h3 {
+      color: var(--accent);
+      margin: 20px 0 6px;
+      font-size: 1.05rem;
+    }
+    ul { padding-left: 20px; }
+    a { color: var(--accent); }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.88rem;
+      margin-top: 24px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Isle of Elements TD</h1>
+      <p class="subtitle">Gizlilik Politikası &nbsp;/&nbsp; Privacy Policy</p>
+      <p class="meta">
+        Geliştirici / Developer: <strong>Hangun Studio (Hüdai Hangün)</strong><br />
+        Son Güncelleme / Last Updated: 21 Aralık 2026 &nbsp;•&nbsp; Paket: <code>com.hangunstudio.isleofelementstd</code>
+      </p>
+      <div class="lang-nav">
+        <a href="#tr">Türkçe</a>
+        <a href="#en">English</a>
+      </div>
+    </header>
+
+    <section id="tr" class="card">
+      <h2>Gizlilik Politikası (Türkçe)</h2>
+      <p>
+        <strong>Hangun Studio</strong> olarak <strong>Isle of Elements TD</strong> oyununu oynayan kullanıcılarımızın
+        gizliliğine önem veriyoruz. Bu politika, oyun sırasında hangi verilerin işlendiğini ve nasıl korunduğunu açıklar.
+      </p>
+
+      <h3>1. Yerel Olarak Saklanan Oyun Verileri</h3>
+      <p>
+        Tek oyunculu kayıt dosyaları, en yüksek skor/dalga bilgileri, grafik kalitesi, ses/müzik ayarları, öğretici durumu
+        ve oyun içi takma ad tercihiniz yalnızca <strong>cihazınızın yerel depolama alanında</strong>
+        (<code>PlayerPrefs</code> ve uygulama içi JSON dosyası) saklanır. Uygulamayı sildiğinizde bu veriler otomatik olarak silinir.
+      </p>
+
+      <h3>2. Çevrimiçi Çok Oyunculu (Unity Gaming Services)</h3>
+      <p>
+        Wi-Fi veya 4G/5G üzerinden 6 haneli oda kodu ile çok oyunculu oynamayı seçtiğinizde, bağlantı ve oda yönlendirmesi için
+        <strong>Unity Gaming Services (Unity Authentication ve Unity Relay / Multiplayer)</strong> kullanılır.
+        Bu kapsamda:
+      </p>
+      <ul>
+        <li>E-posta, telefon numarası veya gerçek adınız istenmeden <strong>anonim bir oyuncu kimliği (Anonymous Player ID)</strong> oluşturulur.</li>
+        <li>Oyun içi durum verileri (kule yerleşimleri, skor, can, sohbet mesajları, oda kodu) yalnızca maç süresince şifrelenmiş bağlantı üzerinden aynı odadaki oyunculara iletilir.</li>
+        <li>Unity'nin kendi gizlilik politikası: <a href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener">unity.com/legal/privacy-policy</a></li>
+      </ul>
+
+      <h3>3. İsteğe Bağlı Sesli Sohbet ve Mikrofon İzni (RECORD_AUDIO)</h3>
+      <p>
+        Oyunda arkadaşlarla isteğe bağlı gerçek zamanlı sesli sohbet özelliği bulunur. Mikrofon izni yalnızca kullanıcı
+        <strong>MİK</strong> butonuna bastığında istenir. Ses verileri:
+      </p>
+      <ul>
+        <li>Yalnızca mikrofon açıkken aynı oyun odasındaki oyunculara <strong>anlık olarak</strong> iletilir.</li>
+        <li>Hiçbir sunucuda veya cihazda <strong>kaydedilmez, depolanmaz ve analiz edilmez</strong>.</li>
+        <li>İstediğiniz an mikrofonu kapatabilir veya Android ayarlarından izni geri alabilirsiniz.</li>
+      </ul>
+
+      <h3>4. Reklam, İzleme ve Üçüncü Taraf Paylaşımı</h3>
+      <ul>
+        <li>Oyunda <strong>üçüncü taraf reklam ağı yoktur</strong>.</li>
+        <li>Kişisel verileriniz <strong>satılmaz, kiralanmaz veya reklam amacıyla paylaşılmaz</strong>.</li>
+      </ul>
+
+      <h3>5. Çocukların Gizliliği</h3>
+      <p>
+        Oyun 13 yaş altındaki çocuklardan bilerek kişisel veri toplamaz. Çevrimiçi sohbet/sesli sohbet yalnızca kullanıcı tarafından başlatılır.
+      </p>
+
+      <h3>6. Veri Silme ve İletişim</h3>
+      <p>
+        Yerel verilerinizi cihaz ayarlarından uygulama verilerini temizleyerek veya oyunu kaldırarak silebilirsiniz.
+        Gizlilikle ilgili her türlü soru veya talep için bize ulaşabilirsiniz:<br />
+        <strong>E-posta:</strong> <a href="mailto:hangunhudai92@gmail.com">hangunhudai92@gmail.com</a><br />
+        <strong>Geliştirici:</strong> Hangun Studio (Hüdai Hangün), Karesi / Balıkesir, Türkiye
+      </p>
+    </section>
+
+    <section id="en" class="card">
+      <h2>Privacy Policy (English)</h2>
+      <p>
+        <strong>Hangun Studio</strong> respects the privacy of players of <strong>Isle of Elements TD</strong>.
+        This Privacy Policy explains what information is processed when you play and how it is protected.
+      </p>
+
+      <h3>1. Local On-Device Game Data</h3>
+      <p>
+        Single-player auto-save files, best score/wave records, graphics quality, audio/music preferences, tutorial completion status,
+        and your chosen in-game display name are stored <strong>locally on your device only</strong>
+        (via <code>PlayerPrefs</code> and an app-private JSON file). Uninstalling the app removes all local data.
+      </p>
+
+      <h3>2. Online Multiplayer (Unity Gaming Services)</h3>
+      <p>
+        When you choose to play online using a 6-character room code over Wi-Fi or 4G/5G,
+        <strong>Unity Gaming Services (Unity Authentication &amp; Unity Relay / Multiplayer)</strong> is used to establish encrypted room connections:
+      </p>
+      <ul>
+        <li>An <strong>anonymous player ID</strong> is generated without requiring your email address, phone number, or real name.</li>
+        <li>Gameplay messages (tower states, scores, lives, text chat, room codes) are relayed in transit only to players in the same match room.</li>
+        <li>Unity Privacy Policy: <a href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener">unity.com/legal/privacy-policy</a></li>
+      </ul>
+
+      <h3>3. Optional Voice Chat &amp; Microphone Permission (RECORD_AUDIO)</h3>
+      <p>
+        The game offers optional real-time voice chat during multiplayer matches. Microphone permission is requested
+        <strong>only</strong> when you explicitly tap the <strong>MIC</strong> button. Audio streams:
+      </p>
+      <ul>
+        <li>Are transmitted live solely to participants inside the same game room while your microphone is unmuted.</li>
+        <li>Are <strong>never recorded, saved, stored, or analyzed</strong> on any server or device.</li>
+        <li>Can be disabled anytime in-game or revoked via your device's permission settings.</li>
+      </ul>
+
+      <h3>4. Advertising, Tracking &amp; Data Sharing</h3>
+      <ul>
+        <li>The game contains <strong>no third-party advertising SDKs</strong>.</li>
+        <li>We <strong>never sell, rent, or trade</strong> your personal information.</li>
+      </ul>
+
+      <h3>5. Children's Privacy</h3>
+      <p>
+        Isle of Elements TD does not knowingly collect personal information from children under 13.
+        Multiplayer and voice chat features are strictly opt-in.
+      </p>
+
+      <h3>6. Data Deletion &amp; Contact</h3>
+      <p>
+        You can delete all local game data at any time by clearing the app's storage in Android settings or uninstalling the game.
+        For any privacy questions or requests, please contact:<br />
+        <strong>Email:</strong> <a href="mailto:hangunhudai92@gmail.com">hangunhudai92@gmail.com</a><br />
+        <strong>Developer:</strong> Hangun Studio (Hüdai Hangün), Karesi / Balıkesir, Türkiye
+      </p>
+    </section>
+
+    <footer>
+      © 2026 Hangun Studio — Isle of Elements TD (<code>com.hangunstudio.isleofelementstd</code>)
+    </footer>
+  </div>
+</body>
+</html>
